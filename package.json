@@ -1,0 +1,17 @@
+{
+  "name": "04-todo-list",
+  "version": "1.0.0",
+  "description": "Proyecto de tareas por hacer mediante consola node",
+  "license": "MIT",
+  "author": "Johann C",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "inquirer": "^8.2.5",
+    "uuid": "^13.0.0"
+  }
+}
